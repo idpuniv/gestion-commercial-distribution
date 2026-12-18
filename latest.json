@@ -1,11 +1,11 @@
 {
-    "version": "1.0.16",
-    "pub_date": "2026-12-17T19:33:12.689Z",
+    "version": "1.0.18",
+    "pub_date": "2026-12-18T01:34:06.007Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN0FmcW1ZMURNU29xR3NqaElnS2M1WmgzVllmZzdhWnYrZUUyV1FEaWF6QkZhTFQvZTAzdWRWN2R3WU5MR2JXUjFTSjlEZ1pWNHF1RlRwa0hteXVXeWdXcDJRNjk0dEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1OTkyCWZpbGU6R2VzdGlvbiBDb21tZXJjaWFsZV8xLjAuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNgpIc2pLU1R3dmNJTTN3dDZpSnRkaGtSYllwckZGNzd1NUpvNERUUmZiWldxdEVtbGhpRmJpM0hmSkpFVWpsVjRZZnZkNTd1bFI4UE9xcnMzdkIwRlNDQT09Cg==",
-            "url": "https://downloads.pitecheserver.xyz/downloads/gc/1.0.16/GestionCommerciale-Setup-1.0.16.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN0FmcW1ZMURNU2w1WjZ0dTMzaGU5cXpKTFhGUGp1VDI2emlyT1ljVGtrMmpDNXpsb0haMVUrNzNHQkFSNWc2MXE1V2RXaTN4RDl2T0hUSTNydGtURFh6R1NJNDdhbndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU3NjQ1CWZpbGU6R2VzdGlvbiBDb21tZXJjaWFsZV8xLjAuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOApZeUVwNG1IUXBWdHR5U1k3SVkvNHVPSjNrTTVwVGxoUlZBNncxeVNLN2JTRE5qd3RDSFhVT29CdkMrVGtlcE5mSTE3RHBzd25GWERSWUZSc0R6TW5BQT09Cg==",
+            "url": "https://downloads.pitecheserver.xyz/downloads/gc/1.0.18/GestionCommerciale-Setup-1.0.18.exe"
         }
     },
-    "config": "eyJjb25maWdfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2lkcHVuaXYvZ2VzdGlvbi1jb21tZXJjaWFsLWRpc3RyaWJ1dGlvbi9tYWluL2xhdGVzdC5qc29uIiwidXBkYXRlX3VybHMiOlsiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2lkcHVuaXYvZ2VzdGlvbi1jb21tZXJjaWFsLWRpc3RyaWJ1dGlvbi9tYWluL2xhdGVzdC5qc29uIl0sImVycm9yX3VybCI6Imh0dHBzOi8vcGNzOlFkWHZGTDZzdVNVd2c1M0tHZDAzcGNWVEVRaHZoeFRjcFJ5SjRXSFpLR2NAbG9ncy5waXRlY2hlc2VydmVyLnh5ei9sb2tpL2FwaS92MS9wdXNoIiwiaXNzdWVkX2F0IjoxNzk3NTM1OTkyfQ.0PGoW15JQEZ_kY_o5bj71n9g8sAF3Z1ExYWb8H42HpfVMMSfxwz-E-Y5weWKYP9CZwBV4TsQ01Ltuf5Q8XpGDA"
+    "config": "eyJjb25maWdfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2lkcHVuaXYvZ2VzdGlvbi1jb21tZXJjaWFsLWRpc3RyaWJ1dGlvbi9tYWluL2xhdGVzdC5qc29uIiwidXBkYXRlX3VybHMiOlsiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2lkcHVuaXYvZ2VzdGlvbi1jb21tZXJjaWFsLWRpc3RyaWJ1dGlvbi9tYWluL2xhdGVzdC5qc29uIl0sImVycm9yX3VybCI6Imh0dHBzOi8vcGNzOlFkWHZGTDZzdVNVd2c1M0tHZDAzcGNWVEVRaHZoeFRjcFJ5SjRXSFpLR2NAbG9ncy5waXRlY2hlc2VydmVyLnh5ei9sb2tpL2FwaS92MS9wdXNoIiwiaXNzdWVkX2F0IjoxNzk3NTU3NjQ2fQ.EI6nB_BJ1qSp01Uixeqlwu7CvagzWyJ18vT9jbXNmGJDseQyHg3J6bPzs0I2Js0AbIb-cTM8ZyxoMgXChezbCg"
 }
